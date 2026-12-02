@@ -1,6 +1,7 @@
 ## ***Python for Astronomy*** fall/winter 2026 seminar 
 
-![messier27](m27.png)
+<!-- ![messier27](m27.png) -->
+![](gaia_observations.png) 
 
 taught for BRIEF Boyce Astro Foundation by Chandru Narayan - *updated Dec 2, 2026*
 
