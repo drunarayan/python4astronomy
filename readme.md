@@ -27,7 +27,7 @@ Item|Date|Google Meet Link|Google Recording Link
 
 
 ### P4A NEWS - READ THIS SECTION BELOW FOR NEW UPDATES!
-- ***Dec 2***. [````European Space Agency Gaia Mission Data Release 4 - Biggest data release yet````](https://www.youtube.com/live/OMGK9WWa2oM?si=RpbWBUguDJkk2mLy). What an amazing sattelite this was to Astronomy. We are celebrating it by using its data to plot [````half-a-million stars in a Hertzsprung Russell Diagram (HRD)````](https://drunarayan.github.io/python4astronomy/#projects-schedule)!
+- ***Dec 2***. [````European Space Agency Gaia Mission Data Release 4 - Biggest data release yet````](https://www.youtube.com/live/OMGK9WWa2oM?si=RpbWBUguDJkk2mLy){:target="_blank"}. What an amazing sattelite this was to Astronomy. We are celebrating it by using its data to plot [````half-a-million stars in a Hertzsprung Russell Diagram (HRD)````](https://drunarayan.github.io/python4astronomy/#projects-schedule)!
 - ***Nov 26***. [````GAIA Query & HRD session recording from Nov 25th is now added````](#seminar-zoom-meeting-links---sessions-are-recorded). Happy Thanksgiving!
 - ***Nov 20***  [Nov 18th recording is posted below. Attendance was very low?](#seminar-zoom-meeting-links---sessions-are-recorded)
 -  ***Nov 11*** - ***PLEASE NOTE: SKIPPING NOV 11 CLASS. WILL RESUME NOV 18***. Many of you missed the Nov 4th session.  We covered Kepler’s laws and used it to calculate the mass of the central star.  Please do the [***Project #2 homework to catch up during this week***](https://drunarayan.github.io/python4astronomy/#required-minimum-homework-schedule-for-each-project). I have posted the recording of the 2 sessions below.   
