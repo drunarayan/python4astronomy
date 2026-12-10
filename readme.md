@@ -3,7 +3,7 @@
 <!-- ![messier27](m27.png) -->
 ![](gaia_observations.png) 
 
-[````new esa video````](https://www.youtube.com/watch?v=ke460IeOaFg){:target="_blank"} taught for BRIEF Boyce Astro Foundation by Chandru Narayan - *updated Dec 2, 2026*
+[````new esa video````](https://www.youtube.com/watch?v=ke460IeOaFg){:target="_blank"} taught for BRIEF Boyce Astro Foundation by Chandru Narayan - *updated Dec 9, 2026*
 
 *[Please use this website](https://drunarayan.github.io/python4astronomy/) for all details about this seminar. If you have any questions, post them to the [slack channel](https://briefprograms.slack.com/archives/C0AKJ3J08KG){:target="_blank"}.  Please ````use Chrome or other html5 compatible browser. The Safari browser or accessing from a tablet will NOT work````.*
 
